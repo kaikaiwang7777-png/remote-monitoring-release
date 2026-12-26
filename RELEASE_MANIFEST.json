@@ -2,11 +2,11 @@
   "platform": "Ubuntu24.04-amd64",
   "profile": "application_update",
   "schema": "RM_VPS_APPLICATION_RELEASE_V1",
-  "source_commit": "892a55bce37f5bda1671b82d0f80dd3de07e1c33",
-  "source_tree": "18be3c720a60def5a0effbea402cec374851a851",
+  "source_commit": "8523e124050b3299731f74d1c3afb6805d4c4056",
+  "source_tree": "b6a1fcb0957dab4027b67597d667ce092b1cfcd8",
   "trust": "EXISTING_RMR_UPDATE_V1_HTTPS_CA_NO_SIGNATURE",
   "update_catalog": {
-    "expires_at_utc": "2027-01-23T09:54:20Z",
+    "expires_at_utc": "2027-01-25T12:58:40Z",
     "files": {
       "LICENSES.json": {
         "mode": 420,
@@ -25,18 +25,18 @@
       },
       "app/MANIFEST.json": {
         "mode": 420,
-        "sha256": "ca0d8ad15fac01c731fd10977e3b6ac7fe33b2fc8ae6a6a17c76d5008d0c186d",
-        "size_bytes": 145311
+        "sha256": "9d811b6b0e4622963ccb90bfcbae40c3ef8b4ef070929d56cb4baa54144100f6",
+        "size_bytes": 143231
       },
       "app/SHA256SUMS": {
         "mode": 420,
-        "sha256": "90ea7d1c840aa326b4fa77df9f0b053e2621f66afcbfc5e935afb58228c500ce",
+        "sha256": "b07aaa79681547782149fca47e1fa0c94ba26221deb3abd2903cfd0853e71b5f",
         "size_bytes": 4058
       },
       "app/rm-server": {
         "mode": 493,
-        "sha256": "f31a2e20614b838953927afe2fa095261b9380f2f3c9ad644f2404e26e5bb210",
-        "size_bytes": 24893812
+        "sha256": "47c7cc966e0f36fd33e5f507328245661b7388228220b7298c90428e77f985a4",
+        "size_bytes": 24894788
       },
       "app/server/migrations/001_core.sql": {
         "mode": 420,
@@ -198,35 +198,35 @@
         "sha256": "8716ce725d4e9293ca6a1b8bb5a96cd291f75153398481c3ba527d9462d58ac9",
         "size_bytes": 691
       },
-      "app/webroot/assets/index-D17jWuH1.js": {
-        "mode": 420,
-        "sha256": "8dbf659ffc3e2883b8794cae1c712de75f4118a71a741fdf858f212767620ed9",
-        "size_bytes": 761219
-      },
       "app/webroot/assets/index-DVAG5Yjx.css": {
         "mode": 420,
         "sha256": "1e389185b670fc0b77ebd7e254c2522e084570f82a530b5da1ca0ebf4f668f56",
         "size_bytes": 59314
       },
+      "app/webroot/assets/index-DuX_taP4.js": {
+        "mode": 420,
+        "sha256": "02bcc0f1390aec7262faba90043a423241d8ee731fdf500481d78203917f193b",
+        "size_bytes": 761447
+      },
       "app/webroot/index.html": {
         "mode": 420,
-        "sha256": "a8472ecb96ae831ee2e78d5733ec00decdd88b05e766ad222f836e5bd5d900b2",
+        "sha256": "3f39255da6356685532b40b0a7bbdb3d1ed6e3202d8b7174d0428c13c58228c2",
         "size_bytes": 421
       },
       "manager/asset_store.py": {
         "mode": 420,
-        "sha256": "fd7304340d4df7bb821754d400e5ce55247edfaf530a0d32fba70e799e3c9d97",
-        "size_bytes": 30229
+        "sha256": "c15302a4436dede9d6dd1c945c3e7754dc54092c0f7f178f1039b1b38be72ea2",
+        "size_bytes": 30279
       },
       "manager/cli.py": {
         "mode": 420,
-        "sha256": "f779909ed03da9e6261d257e755db627d7109749b335d6099c3e45e6eaa644fb",
-        "size_bytes": 3949
+        "sha256": "9ebbf8e0c3927d232dd57da3b73adcfe154511c4f9e4defc417be94da7cfc4eb",
+        "size_bytes": 4526
       },
       "manager/database.py": {
         "mode": 420,
-        "sha256": "65bac9abf0aa1ea07ff9cf33575e5abf3c18a7830da3b33358582ea1596d45ed",
-        "size_bytes": 42056
+        "sha256": "1f0e5cb077283666491fc8c1f94c1cee26e3043e5fe523f84bc07cdfc37423cf",
+        "size_bytes": 43595
       },
       "manager/database_contract.py": {
         "mode": 420,
@@ -235,8 +235,8 @@
       },
       "manager/database_flow.py": {
         "mode": 420,
-        "sha256": "1f7d72692f6a96f138c8507da4636e48a9c48bd77abe285f711090acb12a5fc8",
-        "size_bytes": 4647
+        "sha256": "17955942a104e5a20769ae16d88eb9b2b19867a67986f710b8dda77f0e006ff9",
+        "size_bytes": 5126
       },
       "manager/database_policy.py": {
         "mode": 420,
@@ -245,8 +245,8 @@
       },
       "manager/engine.py": {
         "mode": 420,
-        "sha256": "917c3cf42382c0f1842b8a12351966de88a4fbbdd8be0f99a3748c7604e82f97",
-        "size_bytes": 37124
+        "sha256": "81a8459fa36cee5678a1cdb21eeb87468106ca87a6ac130a8f124135c41cf569",
+        "size_bytes": 53565
       },
       "manager/fresh.py": {
         "mode": 420,
@@ -255,8 +255,8 @@
       },
       "manager/host.py": {
         "mode": 420,
-        "sha256": "15e7a96c33c70da19fad48592ae46affa52cb5bf9e1db4a07cade2acf7b83699",
-        "size_bytes": 20490
+        "sha256": "9820d073c5920d3827cb40315d69fb68a2464528a12682800cccf59c0426f964",
+        "size_bytes": 52026
       },
       "manager/manager_lifecycle.py": {
         "mode": 420,
@@ -270,8 +270,8 @@
       },
       "manager/protocol.py": {
         "mode": 420,
-        "sha256": "00a460eeb8a2ddcb9ee58a29178fbb364f6d50b556d4bb36905c33d76edb0d68",
-        "size_bytes": 16036
+        "sha256": "fe3a08533ff81c1e76a0f06561f5306b1e42f1e0a008d7929c64fe1f16c38cf1",
+        "size_bytes": 16578
       },
       "manager/runtime-lock.json": {
         "mode": 420,
@@ -305,32 +305,32 @@
       }
     },
     "from_content_ids": [
-      "42cd7ee283bca3595253572c284f798c0ec2a95db55f7350e5cadf416f6534ae"
+      "f85315439f5ad535715402bc8526fae2d3bae37ba78109f3a9e068a1b7f951bd"
     ],
     "from_versions": [
-      "RMR-v0.1.29-prerelease.20261218.1"
+      "RMR-v0.1.30-prerelease.20261224.1"
     ],
     "migration": "PG_ORDERED_TRANSACTION_V1",
     "minimum_manager": 2,
-    "notes": "首份 V30 RMR 測試更新；保留原固定 RMW 0.1.3 相容要求。新版 RMW 留待後續 V30 系列修訂。",
+    "notes": "V31 phase 1 prerelease: recording storage capacity correction and Manager compatibility bridge.",
     "package": {
-      "sha256": "15db1f2de1de7e944606551dfb3d38eec6f0af4295b747b91e0e6c1ff8e755c1",
-      "size_bytes": 12102245
+      "sha256": "d3e22f84d5eb5c81e9bcfb272df89c2f49c9c0c1819387b0abeb077a85676fc2",
+      "size_bytes": 12115144
     },
-    "package_commit": "f6697a3a2cfab3d264a197bb4756e51afd64171b",
+    "package_commit": "3dda61832476f7c1f6c4a52af9bb6a2675b9acd7",
     "plaintext": {
-      "sha256": "adf94c322fe0f66e2148968393e5cf42bc80b21df70f3fdec011f78b1ee26b88",
-      "size_bytes": 12101630
+      "sha256": "d97836df4b4552d7439837050dfdb519776cbe4cc7b04d4dbe0f5f27c9715ee7",
+      "size_bytes": 12114529
     },
     "platform": "Ubuntu24.04-amd64",
     "profile": "application_update",
-    "published_at_utc": "2026-12-24T09:54:20Z",
+    "published_at_utc": "2026-12-26T12:58:40Z",
     "schema": "RM_VPS_UPDATE_V1",
-    "sequence": 2026122401,
-    "source_commit": "892a55bce37f5bda1671b82d0f80dd3de07e1c33",
-    "version": "RMR-v0.1.30-prerelease.20261224.1"
+    "sequence": 2026122601,
+    "source_commit": "8523e124050b3299731f74d1c3afb6805d4c4056",
+    "version": "RMR-v0.1.31-prerelease.20261226.1"
   },
-  "version": "RMR-v0.1.30-prerelease.20261224.1",
+  "version": "RMR-v0.1.31-prerelease.20261226.1",
   "windows_resources": {
     "manifest": {
       "sha256": "cb258553d897897ee2eefb9ae4f76973599584842a1afdae6d3f733916e48476",
